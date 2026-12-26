@@ -1,0 +1,3 @@
+reference 0.2.45 blocks.0.attn.out_proj 5376 7168
+rows 64 relative_l2 0.008633160963654518
+rows 256 relative_l2 0.008568228222429752

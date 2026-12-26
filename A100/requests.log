@@ -1,0 +1,8 @@
+prbench2048generate start 1798256213.2940545
+prbench2048generate 200 22.375
+prbench2048edit start 1798256235.8213391
+prbench2048edit 200 30.054
+prbench4096generate start 1798256265.9883265
+prbench4096generate 200 46.608
+prbench4096edit start 1798256313.1118982
+prbench4096edit 200 61.36
